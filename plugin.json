@@ -1,0 +1,19 @@
+{
+  "name": "hystflow",
+  "version": "0.1.0",
+  "description": "滞回曲线试验数据分析：计算转角/弯矩，提取峰值点，生成骨架、刚度退化、承载力退化曲线与特征参数，导出标准图表、表格和论文式报告。",
+  "author": {
+    "name": "孙瑞哲"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "HystFlow",
+    "shortDescription": "位移-荷载 → 滞回/骨架/刚度/承载力曲线 + 特征参数 + 报告",
+    "longDescription": "面向低周往复（拟静力）加载试验的一站式科研分析插件：读取位移-荷载 Excel，计算转角 θ 与弯矩 M，按荷载极值提取峰值点，生成骨架曲线、刚度退化曲线、承载力退化曲线，用等能量法求屈服点并计算延性系数，最终导出标准样式图表、三线表 Excel 与论文式 Word 报告。",
+    "developerName": "孙瑞哲",
+    "category": "科研分析",
+    "capabilities": [],
+    "defaultPrompt": "帮我分析这份滞回曲线数据：有效长度 1.35m，12 级每级 3 循环。"
+  }
+}

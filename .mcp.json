@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "hystflow": {
+      "command": "D:\\python\\python.exe",
+      "args": [
+        "C:\\Users\\孙瑞哲\\Documents\\Acode\\Studio\\plugins\\hystflow\\scripts\\mcp_server.py"
+      ],
+      "cwd": "C:\\Users\\孙瑞哲\\Documents\\Acode\\Studio\\plugins\\hystflow",
+      "env": {
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}
